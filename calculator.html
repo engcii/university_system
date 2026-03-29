@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML + CSS Calculator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(135deg, #c850c0, #4158d0);
+    }
+
+    .calculator {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+
+    .display {
+      width: 100%;
+      height: 60px;
+      background-color: #f1f3f6;
+      border-radius: 15px;
+      text-align: right;
+      padding: 10px;
+      font-size: 2rem;
+      margin-bottom: 20px;
+      line-height: 60px;
+      color: #333;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .buttons button {
+      padding: 10px 10px;
+      font-size: 1.5rem;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+      background-color: #e0e0e0;
+    }
+
+    .buttons button:hover {
+      background-color: #d4d4d4;
+    }
+
+    .buttons .operator {
+      background-color: #f57c00;
+      color: white;
+    }
+
+    .buttons .operator:hover {
+      background-color: #ef6c00;
+    }
+
+    .buttons .equal {
+      background-color: #388e3c;
+      color: white;
+      grid-column: span 2;
+    }
+
+    .buttons .equal:hover {
+      background-color: #2e7d32;
+    }
+
+    .buttons .clear {
+      background-color: #d32f2f;
+      color: white;
+    }
+
+    .buttons .clear:hover {
+      background-color: #c62828;
+    }
+
+    /* Optional: Add a “pressed” effect using CSS only */
+    .buttons button:active {
+      transform: scale(0.95);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="calculator">
+    <div class="display">0</div>
+    <div class="buttons">
+      <button class="clear">C</button>
+      <button>7</button>
+      <button>8</button>
+      <button>9</button>
+      <button class="operator">/</button>
+
+      <button>4</button>
+      <button>5</button>
+      <button>6</button>
+      <button class="operator">*</button>
+
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button class="operator">-</button>
+
+      <button>0</button>
+      <button>.</button>
+      <button class="equal">=</button>
+      <button class="operator">+</button>
+    </div>
+  </div>
+
+</body>
+</html>
